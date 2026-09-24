@@ -1,61 +1,132 @@
 @import "variables.scss";
 
-body {
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
     font-size: 16px;
-    font-family: $font-sans-serif;
 }
 
-h2 {
-    font-size: 1.4rem;
-    margin-bottom: 20px;
-    font-family: $font-serif;
-    font-weight: normal;
-}
-
-h3 {
-    font-size: 1.3rem;
-    font-weight: bold;
-}
-
-h4 {
-    color: $color-primary;
+body {
+    font-family: $font-body;
     font-size: 1rem;
-    font-weight: bold;
+    color: $color-text;
+    background-color: $color-bg;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+
+    // Paper-like grain texture
+    background-image: url("data:image/svg+xml,%3Csvg width='200' height='200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
 }
 
-.separator {
-    background-color: $color-primary;
-    display: inline-block;
+h1, h2, h3, h4, h5, h6 {
+    font-family: $font-display;
+    font-weight: 700;
+    color: $color-dark;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
 
-    &.landscape {
-        width: 150px;
+p {
+    margin-bottom: $space-md;
+}
+
+a {
+    color: $color-accent;
+    text-decoration: none;
+    transition: color $transition;
+
+    &:hover {
+        color: $color-accent-hover;
+        text-decoration: none;
+    }
+}
+
+::selection {
+    background: $color-accent;
+    color: $color-white;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+// Section spacing
+.section {
+    padding: $space-2xl 0;
+
+    @media (max-width: $bp-md) {
+        padding: $space-xl 0;
+    }
+}
+
+// Section label — mono uppercase
+.section-label {
+    font-family: $font-mono;
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: $color-text-muted;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: $space-lg;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    &::before {
+        content: '';
+        display: inline-block;
+        width: 24px;
         height: 2px;
-        margin-top: 30px;
-        margin-bottom: 30px;
+        background: $color-accent;
     }
 }
 
-.padding {
-    padding-top: 50px;
-    padding-bottom: 50px;
+// Divider
+.divider {
+    width: 100%;
+    height: 1px;
+    background: $color-border;
+    border: none;
+    margin: 0;
 }
 
-.description {
-    font-family: $font-serif;
-    font-size: 1.1rem;
-
-    h1,
-    h2,
-    h3 {
-        font-family: $font-sans-serif;
+// Stagger reveal
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
 }
 
-.text-primary {
-    color: $color-primary !important;
+@keyframes revealLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
 }
 
-.bg-primary {
-    color: white;
-    background-color: $color-primary !important;
+@keyframes slideAccent {
+    from {
+        transform: scaleX(0);
+    }
+    to {
+        transform: scaleX(1);
+    }
 }

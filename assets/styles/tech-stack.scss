@@ -1,0 +1,17 @@
+@import "variables.scss";
+
+.tech-stack {
+    background: $color-bg-alt;
+    padding: $space-2xl 0;
+    position: relative;
+
+    @media (max-width: $bp-md) {
+        padding: $space-xl 0;
+    }
+
+    &__tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}

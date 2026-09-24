@@ -1,26 +1,34 @@
 @import "variables.scss";
 
-.tags {
-    background-color: $color-primary;
-    color: white;
-    font-family: $font-sans-serif;
+.tech-tag {
+    font-family: $font-mono;
+    font-size: 0.73rem;
+    font-weight: 500;
+    color: $color-dark;
+    background: $color-bg-alt;
+    border: 1px solid $color-border;
     display: inline-block;
-    width: auto;
-    padding: 1px 4px;
-    font-size: .9rem;
-    line-height: 1rem;
-    margin: 0;
-    margin-right: 4px;
-    font-weight: bold;
-    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: $radius-sm;
+    margin: 0 6px 8px 0;
+    transition: all $transition;
+    white-space: nowrap;
 
-    &:last-child {
-        margin-right: 0;
+    &:hover {
+        border-color: $color-accent;
+        color: $color-accent;
+        transform: translateY(-2px);
     }
 
-    &.lg {
-        font-size: 1.2rem;
-        line-height: 1.2rem;
-        padding: 4px 8px;
+    &--sm {
+        font-size: 0.67rem;
+        padding: 3px 10px;
+        margin: 0 4px 6px 0;
+    }
+
+    &--accent {
+        border-color: $color-accent;
+        color: $color-accent;
+        background: rgba($color-accent, 0.05);
     }
 }

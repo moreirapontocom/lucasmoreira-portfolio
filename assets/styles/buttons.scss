@@ -1,73 +1,74 @@
 @import "variables.scss";
 
-@mixin button-base {
-    border-radius: 0;
-    -moz-border-radius: 0;
-    outline: none;
-    box-shadow: none;
-}
-
 .btn {
-    @include button-base;
+    font-family: $font-display;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    padding: 14px 30px;
+    border: 2px solid transparent;
+    border-radius: $radius-sm;
+    cursor: pointer;
+    transition: all $transition;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    position: relative;
+    outline: none;
 
-    &.btn-primary {
-        background-color: black;
-        border-color: black;
+    i {
+        font-size: 0.95rem;
+    }
 
-        &:hover,
-        &:focus,
-        &:active {
-            @include button-base;
+    &--primary {
+        background: $color-dark;
+        color: $color-white;
+        border-color: $color-dark;
 
-            background-color: $color-primary !important;
-            border-color: $color-primary !important;
-            color: white !important;
+        &:hover {
+            background: $color-accent;
+            border-color: $color-accent;
+            color: $color-white;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba($color-accent, 0.25);
         }
     }
 
-    &.btn-outline-primary {
-        color: $color-primary;
-        border-color: $color-primary;
+    &--outline {
+        background: transparent;
+        color: $color-dark;
+        border-color: $color-border;
 
-        &:hover,
-        &:focus,
-        &:active {
-            @include button-base;
-
-            color: white !important;
-            border-color: $color-primary !important;
-            background-color: $color-primary !important;
+        &:hover {
+            border-color: $color-dark;
+            transform: translateY(-2px);
+            color: $color-dark;
         }
     }
 
-    &.btn-secondary {
-        color: white !important;
-        border-color: black;
-        background-color: black;
+    &--ghost {
+        background: none;
+        color: $color-text-muted;
+        border: none;
+        padding: 14px 16px;
 
-        &:hover,
-        &:focus,
-        &:active {
-            @include button-base;
-
-            color: white !important;
-            border-color: $color-primary !important;
-            background-color: $color-primary !important;
+        &:hover {
+            color: $color-accent;
         }
     }
 
-    &.btn-outline-secondary {
-        color: black;
-        border-color: black;
+    &--accent {
+        background: $color-accent;
+        color: $color-white;
+        border-color: $color-accent;
 
-        &:hover,
-        &:focus,
-        &:active {
-            @include button-base;
-
-            color: white !important;
-            border-color: black !important;
-            background-color: black !important;
+        &:hover {
+            background: $color-accent-hover;
+            border-color: $color-accent-hover;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba($color-accent, 0.25);
+            color: $color-white;
         }
     }
 }

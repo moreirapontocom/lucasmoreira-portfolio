@@ -1,6 +1,51 @@
-$color-primary: #D73853;
-$bg-light: #efefef;
-$font-serif: 'Times New Roman', Times, serif;
-$font-sans-serif: Arial, Helvetica, sans-serif;
+// ======================
+// Design System — Warm Brutalist
+// Bold typography, tactile warmth, terracotta accent
+// ======================
 
-$max-width: 576px;
+// Colors
+$color-bg: #FBF7F0;
+$color-bg-alt: #F3EDE3;
+$color-white: #FFFFFF;
+$color-dark: #1A1A1A;
+$color-text: #2C2C2C;
+$color-text-muted: #8C8377;
+$color-accent: #124674;
+$color-accent-hover: #0E3559;
+$color-border: #E6DFD4;
+
+// Typography
+$font-display: 'Urbanist', 'Helvetica Neue', sans-serif;
+$font-body: 'Urbanist', 'Helvetica Neue', sans-serif;
+$font-mono: 'JetBrains Mono', monospace;
+
+// Spacing
+$space-xs: 4px;
+$space-sm: 8px;
+$space-md: 16px;
+$space-lg: 32px;
+$space-xl: 64px;
+$space-2xl: 100px;
+$space-3xl: 140px;
+
+// Breakpoints
+$bp-sm: 576px;
+$bp-md: 768px;
+$bp-lg: 992px;
+$bp-xl: 1200px;
+
+// Radius
+$radius-sm: 4px;
+$radius-md: 10px;
+$radius-lg: 20px;
+$radius-xl: 30px;
+
+// Shadows
+$shadow-soft: 0 4px 30px rgba(26, 26, 26, 0.06);
+$shadow-hover: 0 16px 50px rgba(26, 26, 26, 0.1);
+$shadow-photo: 12px 12px 0 $color-accent;
+
+// Transitions
+$ease-out: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+$ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+$transition: 0.35s $ease-out;
