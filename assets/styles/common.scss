@@ -99,6 +99,42 @@ img {
     margin: 0;
 }
 
+// Language toggle
+.lang-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 100;
+    display: flex;
+    background: $color-white;
+    border: 1px solid $color-border;
+    border-radius: $radius-sm;
+    overflow: hidden;
+    box-shadow: $shadow-soft;
+
+    &__btn {
+        font-family: $font-mono;
+        font-size: 0.7rem;
+        font-weight: 500;
+        letter-spacing: 1px;
+        padding: 8px 14px;
+        border: none;
+        background: transparent;
+        color: $color-text-muted;
+        cursor: pointer;
+        transition: all $transition;
+
+        &:hover {
+            color: $color-dark;
+        }
+
+        &.active {
+            background: $color-accent;
+            color: $color-white;
+        }
+    }
+}
+
 // Stagger reveal
 @keyframes reveal {
     from {

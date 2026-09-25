@@ -4,7 +4,7 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="viewport-fit=cover, width=device-width, initial-scale=1.0">
 	<link rel="icon" type="image/x-icon" href="favicon.ico">
-	<meta name="description" content="Lucas Moreira — Senior Software Engineer with 18+ years building web and mobile apps for companies in Brazil and the US.">
+	<meta name="description" content="Lucas Moreira — Senior Software Engineer and Tech Lead with nearly 20 years of experience building scalable web, mobile, cloud, and AI-powered products for companies in Brazil and the US.">
 	<meta name="author" content="Lucas Moreira">
 	<title>Lucas Moreira — Senior Software Engineer</title>
 
@@ -21,10 +21,16 @@
 </head>
 <body>
 
+	<!-- Language Toggle -->
+	<div class="lang-toggle" id="langToggle">
+		<button class="lang-toggle__btn" data-lang="en">EN</button>
+		<button class="lang-toggle__btn" data-lang="pt">PT</button>
+	</div>
+
 	<!-- ================ ABOUT + PHOTO ================ -->
 	<section class="about section">
 		<div class="container">
-			<span class="section-label">Hello, I'm Lucas Moreira</span>
+			<span class="section-label" data-i18n="greeting">Hello, I'm Lucas Moreira</span>
 
 			<div class="about__inner">
 				<!-- Photo + education + buttons column -->
@@ -37,37 +43,37 @@
 					</div>
 
 					<div class="about__sidebar-section">
-						<h4 class="about__sidebar-title">Education</h4>
+						<h4 class="about__sidebar-title" data-i18n="education_title">Education</h4>
 						<ul class="about__list">
-							<li><strong>Applied AI Engineering</strong> — Postgrad (in progress)</li>
-							<li><strong>TechLead Program</strong> — IFTL (2024)</li>
-							<li><strong>Web Analysis &amp; Development</strong> — UNIBH (2013)</li>
+							<li data-i18n="edu_1"><strong>Applied AI Engineering</strong> — Postgraduate Program (in progress)</li>
+							<li data-i18n="edu_2"><strong>Tech Lead Program</strong> — IFTL (2024)</li>
+							<li data-i18n="edu_3"><strong>Web Analysis &amp; Development</strong> — UNIBH (2013)</li>
 						</ul>
 					</div>
 
 					<div class="about__sidebar-section">
-						<h4 class="about__sidebar-title">Beyond code</h4>
+						<h4 class="about__sidebar-title" data-i18n="beyond_title">Beyond code</h4>
 						<ul class="about__list">
-							<li><strong>3D Printing</strong> — The engineering mindset of designing, measuring, prototyping, and iterating carries over into everything I build in software.</li>
-							<li><strong>Home Automation &amp; IoT</strong> — Making devices talk to each other, building automations with Home Assistant, and connecting the physical world to software.</li>
+							<li data-i18n="beyond_1"><strong>3D Printing</strong> — Designing, measuring, prototyping, testing, and iterating physical products keeps the same engineering mindset I bring to software development.</li>
+							<li data-i18n="beyond_2"><strong>Home Automation &amp; IoT</strong> — Building connected environments with Home Assistant, sensors, devices, automations, and software integrations that bridge the physical and digital worlds.</li>
 						</ul>
 					</div>
 
 					<div class="about__available">
 						<i class="fas fa-circle"></i>
-						Available for monthly contracts, consulting, and freelance projects.
+						<span data-i18n="available">Available for Senior Software Engineer, Tech Lead, consulting, and long-term contract opportunities.</span>
 					</div>
 
 					<div class="about__actions">
 						<a href="assets/lucas-moreira-cv.pdf" class="btn btn--primary" download>
-							<i class="fas fa-download"></i> Download CV
+							<i class="fas fa-download"></i> <span data-i18n="download_cv">Download CV</span>
 						</a>
 						<div class="about__actions-row">
 							<a href="https://www.linkedin.com/in/moreirapontocom/" class="btn btn--outline" target="_blank" rel="noopener noreferrer">
 								<i class="fab fa-linkedin"></i> LinkedIn
 							</a>
-							<a href="https://instagram.com/moreirapontocom" class="btn btn--outline" target="_blank" rel="noopener noreferrer">
-								<i class="fab fa-instagram"></i> Instagram
+							<a href="https://github.com/moreirapontocom" class="btn btn--outline" target="_blank" rel="noopener noreferrer">
+								<i class="fab fa-github"></i> GitHub
 							</a>
 						</div>
 					</div>
@@ -75,18 +81,15 @@
 
 				<!-- Content -->
 				<div class="about__content">
-					<h2 class="about__title">Software Engineer<br>Ready to Build <span class="accent">Amazing Apps.</span></h2>
-					<p class="about__current">Senior Software Engineer &middot; Founder &middot; TechLead &middot; Brazil | USA</p>
+					<h2 class="about__title" data-i18n="main_title">Senior Software Engineer<br>Building Scalable Products, <span class="accent">From Architecture to Production.</span></h2>
+					<p class="about__current" data-i18n="current_role">Senior Software Engineer &middot; Tech Lead &middot; Product Builder &middot; AI-Driven Development &middot; Brazil / US</p>
 
 					<div class="about__text">
-						<p>
-							I've been building software for over <strong>18 years</strong>, working with companies across
-							technology, retail, government, education, and health industries in <strong>Brazil and the United States</strong>.
+						<p data-i18n="bio_1">
+							I've spent nearly <strong>20 years building software</strong>, from early-stage products to production systems used by thousands of people across <strong>Brazil, the United States, and Latin America</strong>. I work across the full product lifecycle — <strong>architecture, frontend, backend, mobile, cloud infrastructure, integrations, and technical leadership</strong> — with a strong focus on building systems that are reliable, scalable, and maintainable.
 						</p>
-						<p>
-							Beyond client work, I've founded my own products — <strong>CertificaWP</strong>, a certificate platform
-							with 100k+ certificates issued across 4 countries, and <strong>Quiz.me</strong>, a social network that
-							reached 75,000 users in just a few months.
+						<p data-i18n="bio_2">
+							Beyond client work, I've also built and launched my own products. <strong>CertificaWP</strong> has issued more than <strong>100,000 certificates across four countries</strong>, while <strong>Quiz.me</strong> grew to <strong>75,000 users within its first months</strong>.
 						</p>
 					</div>
 
@@ -94,8 +97,8 @@
 					<div class="about__highlight">
 						<div class="about__highlight-icon"><i class="fas fa-robot"></i></div>
 						<div class="about__highlight-text">
-							<p>
-								Over the last year and a half, I've transitioned into working daily with <strong>AI-powered development</strong> — creating and refining AI agents, evaluating outputs for security, performance, and business rule compliance. My <strong>18+ years writing code</strong> give me the edge to leverage AI in a way that delivers results faster while maintaining quality, safety, and alignment with real-world requirements.
+							<p data-i18n="ai_block">
+								AI has become a core part of how I build software. I work daily with <strong>AI-assisted and agentic development</strong>, using AI agents to accelerate implementation, research, debugging, testing, and code analysis while applying nearly two decades of engineering experience to validate <strong>architecture, security, performance, maintainability, and business rules</strong>. My goal isn't simply to generate code faster — it's to use AI to <strong>ship better software faster without lowering engineering standards</strong>.
 							</p>
 						</div>
 					</div>
@@ -125,56 +128,57 @@
 						<span class="hero__tag">Git</span>
 						<span class="hero__tag">GitHub Actions</span>
 						<span class="hero__tag">Claude Code</span>
-						<span class="hero__tag">Cursor AI</span>
+						<span class="hero__tag">Cursor</span>
 						<span class="hero__tag">GitHub Copilot</span>
 						<span class="hero__tag">Docker</span>
 						<span class="hero__tag">Agentic Development</span>
+						<span class="hero__tag">AI-Assisted Engineering</span>
 						<span class="hero__tag">n8n</span>
 					</div>
 
 					<div class="about__projects">
-						<h4 class="about__sidebar-title">Selected Projects</h4>
+						<h4 class="about__sidebar-title" data-i18n="projects_title">Selected Projects</h4>
 
 						<div class="project-item">
-							<span class="project-item__role">Techlead</span>
+							<span class="project-item__role">Tech Lead / Senior Full-Stack Engineer</span>
 							<h5 class="project-item__name">Aptitude Medical Systems</h5>
-							<p class="project-item__desc">Medical technology platform. Built fullstack systems for the company's team of scientists, including a Flutter app with medical device connection via BLE. Leading frontend architecture and new features development.</p>
+							<p class="project-item__desc" data-i18n="proj_aptitude">US medical technology company developing diagnostic solutions. Leading frontend architecture and feature development across production systems used by the company's scientific and operational teams. Built full-stack applications and a Flutter mobile app integrating directly with medical devices through Bluetooth Low Energy (BLE). Working across frontend, backend, mobile, cloud infrastructure, system integrations, and technical decision-making.</p>
 							<div class="project-item__tags">
 								<span>React</span><span>Angular</span><span>Node</span><span>Python</span><span>Firebase</span><span>Linux</span><span>GCP</span><span>Google Cloud Functions</span><span>Flutter</span>
 							</div>
 						</div>
 
 						<div class="project-item">
-							<span class="project-item__role">Fullstack</span>
+							<span class="project-item__role">Senior Full-Stack Engineer</span>
 							<h5 class="project-item__name">AlignerPlay</h5>
-							<p class="project-item__desc">Started as a blog and grew into the largest platform in Latin America in its segment — a Netflix-like platform for dentists. Built entirely from scratch, including native iOS/Android apps, payment system integration, and server infrastructure.</p>
+							<p class="project-item__desc" data-i18n="proj_aligner">Helped build the product from the ground up as it evolved from a content platform into a large video education platform for dental professionals across Latin America. Worked across the entire stack, including web applications, backend services, infrastructure, payment integrations, and native mobile applications for iOS and Android.</p>
 							<div class="project-item__tags">
 								<span>Angular</span><span>Node.js</span><span>MySQL</span><span>Flutter</span><span>Linux</span><span>Firewall</span><span>Payment Systems</span>
 							</div>
 						</div>
 
 						<div class="project-item">
-							<span class="project-item__role">Fullstack</span>
-							<h5 class="project-item__name">TechTools / Gov Health App</h5>
-							<p class="project-item__desc">Mobile app for the Brazilian Government — medical appointments, telemedicine, COVID-19 tracking, push notifications, regulatory reports, and integration with healthcare systems.</p>
+							<span class="project-item__role">Full-Stack Engineer</span>
+							<h5 class="project-item__name">TechTools / Brazilian Government Healthcare Platform</h5>
+							<p class="project-item__desc" data-i18n="proj_techtools">Worked on a healthcare platform supporting services for the Brazilian public sector, including medical appointments, telemedicine, COVID-19 monitoring, push notifications, regulatory reporting, and integrations with healthcare systems. Built and maintained mobile and cloud-based components supporting production healthcare workflows.</p>
 							<div class="project-item__tags">
 								<span>Ionic</span><span>Angular</span><span>AWS</span><span>DynamoDB</span><span>Push Notifications</span><span>Healthcare Integrations</span>
 							</div>
 						</div>
 
 						<div class="project-item">
-							<span class="project-item__role">Contractor</span>
-							<h5 class="project-item__name">InterAmerican Development Bank</h5>
-							<p class="project-item__desc">Data normalization system handling 500k+ batch operations. Built Python functions to solve processing bottlenecks when dealing with large-scale data.</p>
+							<span class="project-item__role">Software Engineer / Contractor</span>
+							<h5 class="project-item__name">Inter-American Development Bank</h5>
+							<p class="project-item__desc" data-i18n="proj_idb">Worked on a large-scale data normalization system processing 500,000+ batch operations. Developed Python-based processing solutions to address performance bottlenecks in large datasets while working within an existing PHP/Laravel platform.</p>
 							<div class="project-item__tags">
 								<span>PHP</span><span>Laravel</span><span>MySQL</span><span>JavaScript</span><span>Python</span>
 							</div>
 						</div>
 
 						<div class="project-item">
-							<span class="project-item__role">Founder</span>
+							<span class="project-item__role">Founder / Software Engineer</span>
 							<h5 class="project-item__name">CertificaWP</h5>
-							<p class="project-item__desc">Personal project — a certificate platform with 100k+ certificates issued across Brazil, Argentina, Colombia, and Chile. Includes a custom WordPress plugin for seamless integration.</p>
+							<p class="project-item__desc" data-i18n="proj_certifica">Designed, built, and launched a certificate automation platform that has generated more than 100,000 certificates across Brazil, Argentina, Colombia, and Chile. Built the product architecture, backend, infrastructure, database layer, and a custom WordPress plugin for seamless integration with external websites.</p>
 							<div class="project-item__tags">
 								<span>PHP</span><span>WordPress Plugin</span><span>MySQL</span><span>MongoDB</span><span>Linux</span><span>Firewall</span>
 							</div>
@@ -189,7 +193,7 @@
 	<footer class="footer">
 		<div class="container">
 			<div class="footer__top">
-				<h3 class="footer__title">Let's build <span>something</span><br><span>amazing</span> together.</h3>
+				<h3 class="footer__title" data-i18n="footer_title">Let's build <span>software that</span><br><span>matters.</span></h3>
 				<div class="footer__links">
 					<a href="https://www.linkedin.com/in/moreirapontocom/" target="_blank" rel="noopener noreferrer">
 						<i class="fab fa-linkedin"></i> LinkedIn
@@ -201,7 +205,7 @@
 						<i class="fab fa-instagram"></i> Instagram
 					</a>
 					<a href="assets/lucas-moreira-cv.pdf" download>
-						<i class="fas fa-file-pdf"></i> Download CV
+						<i class="fas fa-file-pdf"></i> <span data-i18n="download_cv">Download CV</span>
 					</a>
 				</div>
 			</div>
@@ -216,6 +220,7 @@
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
 	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
 	<script src="https://kit.fontawesome.com/7273385cb0.js" crossorigin="anonymous"></script>
+	<script src="i18n.js"></script>
 
 </body>
 </html>
