@@ -390,6 +390,11 @@ img {
     gap: 32px;
   }
 }
+@media (max-width: 768px) {
+  .about__content {
+    order: -1;
+  }
+}
 .about__photo-col {
   display: flex;
   flex-direction: column;

@@ -24,6 +24,12 @@
         }
     }
 
+    &__content {
+        @media (max-width: $bp-md) {
+            order: -1;
+        }
+    }
+
     // Left column: photo + buttons
     &__photo-col {
         display: flex;
