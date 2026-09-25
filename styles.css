@@ -223,15 +223,10 @@ img {
 }
 .projects__grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 32px;
 }
-@media (max-width: 992px) {
-  .projects__grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-@media (max-width: 576px) {
+@media (max-width: 768px) {
   .projects__grid {
     grid-template-columns: 1fr;
   }
@@ -255,7 +250,7 @@ img {
 }
 .projects .project-card__image {
   width: 100%;
-  height: 200px;
+  height: 260px;
   overflow: hidden;
   position: relative;
   background: #F3EDE3;
@@ -508,6 +503,89 @@ img {
   flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 32px;
+}
+.about__projects {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.about__projects .about__sidebar-title {
+  align-self: flex-start;
+}
+.about .project-item {
+  border-left: 3px solid #E6DFD4;
+  padding: 16px 20px;
+  background: #FFFFFF;
+  border-radius: 0 4px 4px 0;
+  transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.about .project-item__role {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.62rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #124674;
+  background: rgba(18, 70, 116, 0.08);
+  padding: 2px 10px;
+  border-radius: 3px;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+.about .project-item__name {
+  font-family: "Urbanist", "Helvetica Neue", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+.about .project-item__desc {
+  font-size: 0.88rem;
+  color: #8C8377;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+.about .project-item__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.about .project-item__tags span {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.62rem;
+  color: #8C8377;
+  background: #F3EDE3;
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid #E6DFD4;
+}
+.about__available {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Urbanist", "Helvetica Neue", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #1A1A1A;
+  background: rgba(34, 197, 94, 0.08);
+  border: 1px solid rgba(34, 197, 94, 0.25);
+  border-radius: 10px;
+  padding: 14px 32px;
+}
+.about__available i {
+  color: #22c55e;
+  font-size: 0.5rem;
+  animation: pulse 2s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
 }
 .about__text {
   font-family: "Urbanist", "Helvetica Neue", sans-serif;

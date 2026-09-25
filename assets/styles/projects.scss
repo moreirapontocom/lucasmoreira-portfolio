@@ -9,14 +9,10 @@
 
     &__grid {
         display: grid;
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(2, 1fr);
         gap: $space-lg;
 
-        @media (max-width: $bp-lg) {
-            grid-template-columns: repeat(2, 1fr);
-        }
-
-        @media (max-width: $bp-sm) {
+        @media (max-width: $bp-md) {
             grid-template-columns: 1fr;
         }
     }
@@ -42,7 +38,7 @@
 
         &__image {
             width: 100%;
-            height: 200px;
+            height: 260px;
             overflow: hidden;
             position: relative;
             background: $color-bg-alt;
