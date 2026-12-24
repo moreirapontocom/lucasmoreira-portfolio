@@ -541,8 +541,41 @@ img {
   gap: 8px;
   margin-bottom: 32px;
 }
+.about__skills {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+.about .skill-group {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 8px 16px;
+  align-items: baseline;
+}
+@media (max-width: 576px) {
+  .about .skill-group {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
+.about .skill-group__title {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #124674;
+  margin: 0;
+}
+.about .skill-group__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
 .about__projects {
-  margin-top: 16px;
+  margin-top: 32px;
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -578,9 +611,16 @@ img {
   margin-bottom: 4px;
   line-height: 1.3;
 }
+.about .project-item__date {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  color: #2C2C2C;
+  display: block;
+  margin-bottom: 8px;
+}
 .about .project-item__desc {
   font-size: 0.88rem;
-  color: #8C8377;
+  color: #2C2C2C;
   line-height: 1.6;
   margin-bottom: 14px;
 }
